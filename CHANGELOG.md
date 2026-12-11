@@ -1,5 +1,15 @@
 # @webdevbynight/test-publish-monolith-pnpm-release-change
 
+## 0.0.5
+
+### Patch changes
+
+- remove `id-token` (#10) ([`3cd9c9e`](https://github.com/webdevbynight/test-publish-monolith-pnpm-release-change/commit/3cd9c9e890b60ed03bde537181091adf7c8ee59b))
+
+---
+
+**Full changelog:** [`v0.0.4...v0.0.5`](https://github.com/webdevbynight/test-publish-monolith-pnpm-release-change/compare/v0.0.4...v0.0.5)
+
 ## 0.0.4
 
 ### Patch changes
