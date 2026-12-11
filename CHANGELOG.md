@@ -1,5 +1,15 @@
 # @webdevbynight/test-publish-monolith-pnpm-release-change
 
+## 0.0.6
+
+### Patch changes
+
+- restore `id-token: write` (#12) ([`eea4ce2`](https://github.com/webdevbynight/test-publish-monolith-pnpm-release-change/commit/eea4ce267400a9f8382a4a6eb98c78252d7a1030))
+
+---
+
+**Full changelog:** [`v0.0.5...v0.0.6`](https://github.com/webdevbynight/test-publish-monolith-pnpm-release-change/compare/v0.0.5...v0.0.6)
+
 ## 0.0.5
 
 ### Patch changes
